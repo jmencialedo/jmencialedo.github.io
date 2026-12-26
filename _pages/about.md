@@ -30,7 +30,7 @@ Previously, during my MSc in Biostatistics, I completed my practicum at Dr. Zahr
 </ul>
 
 <figure class="home-photo">
-  <img src="https://javmencia.github.io/files/suds1.jpeg" alt="Javier Mencia-Ledo speaking at a podium at ACR Convergence 2026">
+  <img src="https://jmencialedo.github.io/files/suds1.jpeg" alt="Javier Mencia-Ledo speaking at a podium at ACR Convergence 2026">
   <figcaption>Presenting at ACR Convergence 2026.</figcaption>
 </figure>
 
